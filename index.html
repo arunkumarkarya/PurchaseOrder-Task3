@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purchase Order</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/img.png" type="image/x-icon">
+</head>
+<body>
+    <div id="container">
+        <h2 class="title">PURCHASE ORDER</h2>
+         
+        <div id="logo">
+            <img src="images/img.png" alt="logo" >
+            <p>No 23/7, SBI Colony,Raghavendra Nagar,Chennai-01</p>
+        </div>
+ 
+        <div id="from-to">
+            <section id="from">
+                <nav>
+                <h3>Vendor:</h3>
+                </nav>
+ 
+                <p>
+                    <span>
+                    <strong>Supplier Name:</strong>SM traders
+                    </span>
+                    <span>
+                    <strong>Address:</strong> 43, kambar Street, chennai-600453
+                    </span>
+                    <span>
+                    <strong>GSTIN:</strong>33AACCEPVS1ZH
+                    </span>
+                    <span>
+                    <strong>Supplier Code:</strong> VNDR-104
+                    </span>
+                    <span>
+                    <strong>Contact:</strong>+91-0000000000
+                    </span>
+                    <span>
+                    <strong>Email:</strong> purchase-hg@gmail.com
+                    </span>
+                </p>
+ 
+            </section>
+ 
+            <section id="to">
+                <nav>
+                 <h3>Ship To:</h3>
+                </nav>
+ 
+                <p>
+                    <span>
+                    <strong>Harvest Grocer</strong>
+                    </span>
+                    <span>
+                    No 23/2, SBI Colony. <br>
+                    </span>
+                    <span>
+                    Raghavendra Nagar, Chennai-600001
+                    </span>
+                    <span>
+                    GSTIN:33APFSDF1ZV
+                    </span>
+                    <span>
+                    Contact:+91-0000000001
+                    </span>
+                    <span>
+                    Email:purchase-team@harvest.com
+                    </span>
+                </p>
+            </section>
+        </div>
+ 
+        <div id="toggle-btn">
+            <button id="tshow"><h3>Hide</h3></button>
+        </div>
+ 
+        <div id="table-div">
+            <table id="table">
+                <tr>
+                    <th>S.No</th>
+                    <th>Product Code</th>
+                    <th>Product Name</th>
+                    <th>Quantity</th>
+                    <th>Rate</th>
+                    <th>Amount</th>
+                    <th>Action</th>
+                </tr>
+            </table>
+            <div id="addbut">
+            <button id="addbtn">(+) Add</button>
+            </div>
+
+            <div id="sumbtn">
+            <table id="sumtable">
+                <tr>
+                    <td><button id="totalbtn">Total</button></td>
+                    <td style="color: green;"><strong>TOTAL:</strong></td>
+                    <td id="totalamount">--------</td>
+                </tr>
+            </table>
+            </div>
+ 
+        </div>
+    </div>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
